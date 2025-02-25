@@ -34,7 +34,7 @@ cd "C:\Users\vboxuser\Desktop\library"
 ```
 ![SFBZFg5-1](https://github.com/user-attachments/assets/c9a1d2fe-46d6-481c-bb2e-8fe74a95dbe1)
 
-5. Execute the following commands:
+6. Execute the following commands:
 ```bat
 if exist "C:\Program Files\Microsoft Office\Office14\ospp.vbs" (set "folder=C:\Program Files\Microsoft Office\Office14")
 if exist "C:\Program Files (x86)\Microsoft Office\Office14\ospp.vbs" (set "folder=C:\Program Files (x86)\Microsoft Office\Office14")
@@ -62,7 +62,7 @@ cd "C:\Users\vboxuser\Desktop\library"
 ```
 ![SFBZFg5-1](https://github.com/user-attachments/assets/c9a1d2fe-46d6-481c-bb2e-8fe74a95dbe1)
 
-5. Execute the following commands:
+6. Execute the following commands:
 ```bat
 if exist "C:\Program Files\Microsoft Office\Office15\ospp.vbs" (set "folder=C:\Program Files\Microsoft Office\Office15")
 if exist "C:\Program Files (x86)\Microsoft Office\Office15\ospp.vbs" (set "folder=C:\Program Files (x86)\Microsoft Office\Office15")
